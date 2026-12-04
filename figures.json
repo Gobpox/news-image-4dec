@@ -1,0 +1,452 @@
+{
+ "figures": [
+  {
+   "context": "At least 10 killed in Kyiv in the latest Russian strikes (RTE 4 Dec 01:35 UTC, citing city authorities; AsiaOne/AP: 4 killed in the Oasis mall strike, 12 wounded). The 3 Dec toll was 8 - that was yesterday's figure, NOT printed here.",
+   "display": "10",
+   "key": "kyiv_killed",
+   "keywords": [
+    "Kyiv",
+    "killed"
+   ],
+   "role": "KILLED IN KYIV",
+   "superseded": [],
+   "unit": "deaths",
+   "value": 10
+  },
+  {
+   "context": "4 killed in the strike on the Oasis shopping centre, Obolon district (AsiaOne/AP 4 Dec 02:12 UTC, Kyiv city military administration).",
+   "display": "4",
+   "key": "kyiv_mall_killed",
+   "keywords": [
+    "mall",
+    "killed"
+   ],
+   "role": "KILLED IN KYIV MALL STRIKE",
+   "superseded": [],
+   "unit": "deaths",
+   "value": 4
+  },
+  {
+   "context": "12 wounded in the Oasis mall strike (AsiaOne/AP 4 Dec 02:12 UTC).",
+   "display": "12",
+   "key": "kyiv_mall_wounded",
+   "keywords": [
+    "mall",
+    "wounded"
+   ],
+   "role": "WOUNDED IN KYIV MALL STRIKE",
+   "superseded": [],
+   "unit": "people",
+   "value": 12
+  },
+  {
+   "context": "Up to 500 troops could deploy to Gaza within 60 days, first to Rafah (AP via Yomiuri 4 Dec 02:56 UTC; Khaleej Times; Tribune; India Today).",
+   "display": "500",
+   "key": "gaza_troops",
+   "keywords": [
+    "Gaza",
+    "troops"
+   ],
+   "role": "GAZA STABILISATION TROOPS",
+   "superseded": [],
+   "unit": "troops",
+   "value": 500
+  },
+  {
+   "context": "First deployment within 60 days (AP via Yomiuri 4 Dec 02:56 UTC).",
+   "display": "60",
+   "key": "gaza_deploy_days",
+   "keywords": [
+    "Gaza",
+    "days"
+   ],
+   "role": "DAYS TO GAZA DEPLOYMENT",
+   "superseded": [],
+   "unit": "days",
+   "value": 60
+  },
+  {
+   "context": "Dow fell 100.45 points, 0.2%, to 51,156.87, ending a 7-day winning streak (AA 4 Dec 00:21 UTC; QNC News). Image prints -100 and 51,157 (rounded close).",
+   "display": "-100",
+   "key": "dow_drop",
+   "keywords": [
+    "Dow"
+   ],
+   "role": "DOW POINTS LOST",
+   "superseded": [],
+   "unit": "points",
+   "value": 100
+  },
+  {
+   "context": "Dow close 51,156.87 (AA 4 Dec 00:21 UTC), printed rounded as 51,157. Yesterday's close 51,257.32 is superseded and NOT printed.",
+   "display": "51,157",
+   "key": "dow_close",
+   "keywords": [
+    "Dow",
+    "close"
+   ],
+   "role": "DOW CLOSE",
+   "superseded": [
+    51257
+   ],
+   "unit": "points",
+   "value": 51157
+  },
+  {
+   "context": "7 straight gains ended (AA 4 Dec 00:21 UTC; QNC News).",
+   "display": "7-day",
+   "key": "dow_streak",
+   "keywords": [
+    "Dow",
+    "run"
+   ],
+   "role": "DOW WINNING STREAK ENDED",
+   "superseded": [],
+   "unit": "days",
+   "value": 7
+  },
+  {
+   "context": "OpenAI ARR $50bn at end-November, flat for two months (WSJ via Yahoo Finance 4 Dec 06:10 UTC).",
+   "display": "$50bn",
+   "key": "openai_arr",
+   "keywords": [
+    "OpenAI",
+    "ARR"
+   ],
+   "role": "OPENAI ANNUALISED REVENUE",
+   "superseded": [],
+   "unit": "usd bn",
+   "value": 50
+  },
+  {
+   "context": "Nasdaq futures fell as much as 700 points after the WSJ OpenAI report (CNBC-TV18 4 Dec 06:00 UTC).",
+   "display": "-700",
+   "key": "nasdaq_futures_drop",
+   "keywords": [
+    "Nasdaq",
+    "futures"
+   ],
+   "role": "NASDAQ FUTURES DROP",
+   "superseded": [],
+   "unit": "points",
+   "value": 700
+  },
+  {
+   "context": "Edmundo Gonzalez returns after two years in exile in Spain (Al Jazeera 4 Dec; Yahoo/AP 4 Dec 02:33 UTC).",
+   "display": "2",
+   "key": "gonzalez_exile_years",
+   "keywords": [
+    "Gonzalez",
+    "years"
+   ],
+   "role": "YEARS GONZALEZ IN EXILE",
+   "superseded": [],
+   "unit": "years",
+   "value": 2
+  },
+  {
+   "context": "Prabowo: new rare-earth reserves with proven value over $200bn (CNBC 4 Dec 05:50 UTC, New Asia Forum). Tempo reports $500bn for ALL new mineral reserves combined - a different, larger total, recorded in STORIES.md, not printed.",
+   "display": "$200bn",
+   "key": "indonesia_rare_earth",
+   "keywords": [
+    "rare",
+    "earth"
+   ],
+   "role": "INDONESIA RARE-EARTH RESERVES",
+   "superseded": [],
+   "unit": "usd bn",
+   "value": 200
+  },
+  {
+   "context": "Second Houthi cruise missile intercepted over Riyadh in two nights (The Insight International 4 Dec 06:04 UTC; KSA/SPA 4 Dec 01:04 UTC). The first, on 3 Dec, injured 4 in a Riyadh tower - recorded in STORIES.md.",
+   "display": "2",
+   "key": "riyadh_missile_night",
+   "keywords": [
+    "Riyadh",
+    "nights"
+   ],
+   "role": "NIGHTS OF RIYADH MISSILE ATTACKS",
+   "superseded": [],
+   "unit": "nights",
+   "value": 2
+  },
+  {
+   "context": "Brent -2.65% to $92.80 (AA 4 Dec 00:21 UTC; SpecMarkets $92.86). Yesterday's $96 reading is superseded and NOT printed.",
+   "display": "$92.80",
+   "key": "brent_price",
+   "keywords": [
+    "Brent"
+   ],
+   "role": "BRENT PER BARREL",
+   "superseded": [
+    96
+   ],
+   "unit": "usd",
+   "value": 92.8
+  },
+  {
+   "context": "Spot gold +2.13% to $3,738 (AA 4 Dec 00:21 UTC; Berjaya bulletin $3,734.11). Image prints $3,738.",
+   "display": "$3,738",
+   "key": "gold_price",
+   "keywords": [
+    "Gold"
+   ],
+   "role": "GOLD PER OUNCE",
+   "superseded": [],
+   "unit": "usd",
+   "value": 3738
+  },
+  {
+   "context": "Silver +3.32% to $46 (AA 4 Dec 00:21 UTC).",
+   "display": "$46",
+   "key": "silver_price",
+   "keywords": [
+    "silver"
+   ],
+   "role": "SILVER PER OUNCE",
+   "superseded": [],
+   "unit": "usd",
+   "value": 46
+  },
+  {
+   "context": "Bitcoin down 12.46% in 24h to around $52,000 (AA 4 Dec 00:21 UTC, as of 21:10 GMT). Other snapshots the same morning ($53,561) are earlier readings - image prints the AA figure.",
+   "display": "$52,000",
+   "key": "bitcoin_price",
+   "keywords": [
+    "Bitcoin"
+   ],
+   "role": "BITCOIN PRICE",
+   "superseded": [],
+   "unit": "usd",
+   "value": 52000
+  },
+  {
+   "context": "Bitcoin down 12.46% over 24h (AA 4 Dec 00:21 UTC), printed rounded as -12.5%.",
+   "display": "-12.5%",
+   "key": "bitcoin_drop_pct",
+   "keywords": [
+    "Bitcoin",
+    "drop"
+   ],
+   "role": "BITCOIN 24H DROP",
+   "superseded": [],
+   "unit": "percent",
+   "value": 12.5
+  },
+  {
+   "context": "Trump granted clemency to 63 people, incl. drug and Clean Air Act cases (Al Jazeera 4 Dec 01:22 UTC).",
+   "display": "63",
+   "key": "trump_pardons",
+   "keywords": [
+    "pardons"
+   ],
+   "role": "TRUMP PARDONS AND COMMUTATIONS",
+   "superseded": [],
+   "unit": "people",
+   "value": 63
+  },
+  {
+   "context": "Permitting overhaul could unlock $1.5tn in energy investment, officials say (ETV Bharat 4 Dec 04:16 UTC).",
+   "display": "$1.5tn",
+   "key": "permitting_investment",
+   "keywords": [
+    "permitting",
+    "energy"
+   ],
+   "role": "ENERGY INVESTMENT UNLOCKED",
+   "superseded": [],
+   "unit": "usd tn",
+   "value": 1.5
+  },
+  {
+   "context": "8 civilians killed in two drone strikes on civilian sites in Nyala, South Darfur, one hitting a UN/NGO guesthouse (Xinhua 4 Dec, citing a rights group). A different 8 from Kyiv's toll - different event, different place.",
+   "display": "8",
+   "key": "sudan_nyala_killed",
+   "keywords": [
+    "Nyala",
+    "killed"
+   ],
+   "role": "KILLED IN NYALA DRONE STRIKES",
+   "superseded": [],
+   "unit": "deaths",
+   "value": 8
+  },
+  {
+   "context": "19m face famine in Sudan (UN Secretary-General Guterres, via allAfrica 4 Dec 04:56 UTC).",
+   "display": "19m",
+   "key": "sudan_famine",
+   "keywords": [
+    "Sudan",
+    "famine"
+   ],
+   "role": "PEOPLE FACING FAMINE IN SUDAN",
+   "superseded": [],
+   "unit": "million",
+   "value": 19
+  },
+  {
+   "context": "Sudan signs 100m yuan Chinese grant (Madar 4 Dec 02:17 UTC). Single outlet - REPORTED chip.",
+   "display": "100m",
+   "key": "sudan_china_grant",
+   "keywords": [
+    "Sudan",
+    "grant"
+   ],
+   "role": "CHINA GRANT TO SUDAN",
+   "superseded": [],
+   "unit": "yuan m",
+   "value": 100
+  },
+  {
+   "context": "Chinese H-6 bomber flew within 150 km of Japanese territory on 3 Dec; Japan scrambled jets (Archyde 4 Dec 01:54 UTC).",
+   "display": "150",
+   "key": "japan_bomber_km",
+   "keywords": [
+    "bomber",
+    "km"
+   ],
+   "role": "KM FROM JAPAN, CHINESE BOMBER",
+   "superseded": [],
+   "unit": "km",
+   "value": 150
+  },
+  {
+   "context": "Kospi jumps 2.5%, Nikkei gains (CNBC-TV18 4 Dec 01:36 UTC).",
+   "display": "+2.5%",
+   "key": "kospi_gain",
+   "keywords": [
+    "Kospi"
+   ],
+   "role": "KOSPI GAIN",
+   "superseded": [],
+   "unit": "percent",
+   "value": 2.5
+  },
+  {
+   "context": "Communal violence death toll in Indonesia's Papua rises to at least 38 (CNA 4 Dec 04:30 UTC).",
+   "display": "38",
+   "key": "papua_toll",
+   "keywords": [
+    "Papua"
+   ],
+   "role": "KILLED IN PAPUA COMMUNAL VIOLENCE",
+   "superseded": [],
+   "unit": "deaths",
+   "value": 38
+  },
+  {
+   "context": "Rupiah strengthened to Rp18,412 per dollar at Friday open vs Rp18,433 close (Tempo 4 Dec 05:01 UTC, citing Antara); BI remains in the market after a new record low (Reuters via Yahoo 4 Dec 01:40 UTC). BI dismissed reports of Rp18,800.",
+   "display": "Rp18,412",
+   "key": "rupiah_rate",
+   "keywords": [
+    "Rupiah"
+   ],
+   "role": "RUPIAH PER DOLLAR",
+   "superseded": [],
+   "unit": "rupiah",
+   "value": 18412
+  },
+  {
+   "context": "Cost of hosting estimated at more than EUR36m (Marycamacho Sports 4 Dec 01:17 UTC, citing mayor Jon Insausti).",
+   "display": "EUR36m",
+   "key": "sansebastian_cost",
+   "keywords": [
+    "Sebastian",
+    "cost"
+   ],
+   "role": "SAN SEBASTIAN WORLD CUP COST",
+   "superseded": [],
+   "unit": "eur m",
+   "value": 36
+  },
+  {
+   "context": "Measles cases in Virginia soared to 233 as of 1 Dec, more than the state's total in the previous 35 years combined (WHRO 4 Dec 00:05 UTC).",
+   "display": "233",
+   "key": "virginia_measles",
+   "keywords": [
+    "Virginia",
+    "measles"
+   ],
+   "role": "VIRGINIA MEASLES CASES",
+   "superseded": [],
+   "unit": "cases",
+   "value": 233
+  },
+  {
+   "context": "3 more measles cases in Minnesota across 2 counties (KSTP 4 Dec 00:45 UTC).",
+   "display": "3",
+   "key": "minnesota_measles_new",
+   "keywords": [
+    "Minnesota",
+    "measles"
+   ],
+   "role": "NEW MINNESOTA MEASLES CASES",
+   "superseded": [],
+   "unit": "cases",
+   "value": 3
+  },
+  {
+   "context": "DGHS figures for 2 Dec: 1,402 deaths, 268,977 suspected cases (DevLens 4 Dec, citing The Business Standard). Single-outlet chain - REPORTED chip.",
+   "display": "1,402",
+   "key": "bangladesh_dengue_deaths",
+   "keywords": [
+    "Bangladesh",
+    "dengue"
+   ],
+   "role": "BANGLADESH DENGUE DEATHS",
+   "superseded": [],
+   "unit": "deaths",
+   "value": 1402
+  },
+  {
+   "context": "Personal details of up to 14m Australians compromised in Woolworths customer-database hack (Guardian 4 Dec 05:27 UTC; CNA 4 Dec 04:10 UTC). No card details, bank details or passwords affected.",
+   "display": "14m",
+   "key": "woolworths_customers",
+   "keywords": [
+    "Woolworths"
+   ],
+   "role": "AUSTRALIANS HIT BY WOOLWORTHS HACK",
+   "superseded": [],
+   "unit": "million",
+   "value": 14
+  },
+  {
+   "context": "US initial jobless claims fell 10,000 to 181,000 in the week ending 28 Nov, lowest since 1969 (AA 4 Dec 00:21 UTC).",
+   "display": "181k",
+   "key": "jobless_claims",
+   "keywords": [
+    "jobless",
+    "claims"
+   ],
+   "role": "US JOBLESS CLAIMS",
+   "superseded": [],
+   "unit": "thousand",
+   "value": 181
+  },
+  {
+   "context": "More than 6,000 people have died from Ebola since the latest DRC outbreak began in May (MNN 4 Dec 05:00 UTC). Single outlet - REPORTED chip.",
+   "display": "6,000",
+   "key": "ebola_deaths",
+   "keywords": [
+    "Ebola"
+   ],
+   "role": "EBOLA DEATHS IN DRC",
+   "superseded": [],
+   "unit": "deaths",
+   "value": 6000
+  },
+  {
+   "context": "At least 150 commercial vessels in the Middle East attacked this year (Al Jazeera liveblog 4 Dec, citing a shipping chief). Single outlet - REPORTED chip.",
+   "display": "150",
+   "key": "ships_attacked_2026",
+   "keywords": [
+    "ships",
+    "attacked"
+   ],
+   "role": "COMMERCIAL VESSELS ATTACKED IN 2026",
+   "superseded": [],
+   "unit": "vessels",
+   "value": 150
+  }
+ ]
+}
